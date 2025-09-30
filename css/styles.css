@@ -1,0 +1,224 @@
+/* TPOGRAFIAS */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* VARIABLES */
+:root {
+    --color-grisClaro: #EDEDED;
+    --color-gris: #CCCCCC;
+    --color-grisOscuro: #3c3c3c;
+    --color-negro: #000;
+    --color-azulOscuro: #5B7FA3;
+    --color-azul: #A1C5E9;
+    --tipografia: "Roboto", sans-serif;
+}
+
+/* BASICAS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--tipografia);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.ancho {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.margen {
+    padding: 15px;
+}
+
+.centrar {
+    text-align: center;
+}
+
+
+figure .logo{
+    max-width: 150px;
+}
+
+nav {
+    background-color: white;
+    border-top: 3px var(--color-grisClaro) solid;
+    border-bottom: 3px var(--color-grisClaro) solid;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: 15px 30px;
+    color: #333;
+    display:inline-block;
+    text-align: center;
+}
+nav li {
+    border-right: 3px var(--color-grisClaro) solid;
+}
+
+.left {
+    border-left: 3px var(--color-grisClaro) solid;
+}
+nav ul li a:hover{
+    background-color: var(--color-negro);
+    color: white;
+}
+
+.contenedor_slide {
+    min-height: 400px;
+    background-image: url("../img/foto_slide.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor_slide h1 {
+    background-color: rgba(255, 255, 255, 0.537) ;
+    padding: 10px 20px;
+    font-weight: 800;
+}
+
+.barra_titulo {
+    background-color: var(--color-negro);
+    color: white;
+    padding: 15px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor_cards {
+    background-color: var(--color-grisClaro);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px; 
+    /* border: 1px blue solid; */
+}
+
+.card {
+    max-width: 280px;
+    /* border: 1px red solid; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px 30px;
+}
+
+.card figure img {
+    /* border: 2px greenyellow solid; */
+    border-radius: 100px;
+    width: 200px;
+    height: 200px;
+}
+
+.card p {
+    padding: 20px 0px;
+}
+
+.card a {
+    text-decoration: none;
+    color: var(--color-negro);
+    background-color: var(--color-gris);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+footer {
+    padding: 20px 0px 5px 0px;
+}
+
+footer .bar_gris {
+    border: none;
+    height: 6px;
+    background-color: var(--color-gris);
+}
+
+footer .bar_grisOscuro {
+    border: none;
+    height: 6px;
+    background-color: var(--color-grisOscuro);
+}
+
+footer .contenedor_footer {
+    min-height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+}
+
+footer .contenedor_redes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+footer a i {
+    font-size: 20px;
+    color: var(--color-grisOscuro);
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li {
+        border: 3px var(--color-grisClaro) solid;
+    }
+
+    .left {
+        border-left: 3px var(--color-grisClaro) solid;
+    }
+
+    footer .contenedor_footer {
+        min-height: 150px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 0px;
+    }
+
+    footer .contenedor_redes {
+    gap: 55px;
+    }
+
+    footer a i {
+        font-size: 25px;
+        color: var(--color-azulOscuro);
+    }
+
+    footer .bar_grisOscuro {
+    border: none;
+    height: 10px;
+    background-color: var(--color-azulOscuro);
+    }
+}
